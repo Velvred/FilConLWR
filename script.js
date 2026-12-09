@@ -58,7 +58,7 @@ const E=[
 
 [1890,'August','spain','Madrid','Departure for Madrid','Despite warnings of danger, he went to Madrid to seek justice and legal help for Calamba.'],
 
-[1891,'February','spain','Biarritz','Arrival in Biarritz','He stayed at the Boustead villa and is said to have proposed to Nellie Boustead; it ended when he refused to convert to Catholicism, a condition of her family.'],
+[1891,'February','spain','Biarritz','Arrival in Biarritz','He stayed at the Boustead villa and is said to have proposed to Nellie Boustead; it ended when he refused to change religion, a condition of her family.'],
 
 [1891,'Mar 29','spain','Biarritz','El Filibusterismo Manuscript Finished','The sequel to Noli was darker and more political, dedicated to the priests Gomez, Burgos and Zamora (GOMBURZA), executed in 1872.'],
 
