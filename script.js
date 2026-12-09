@@ -74,7 +74,7 @@ const E=[
 
 [1891,'October','paris','Ghent → Marseille','Departure from Europe','He left Ghent for Paris, then traveled to Marseille and boarded a ship for Hong Kong, ending his second stay in Europe.'],
 
-[1891,'November','asia','Hong Kong','Arrival in Hong Kong','He planned to practice medicine, and his family, evicted from Calamba, joined him there, beginning his next phase.']
+[1891,'November','asia','Hong Kong','Arrival in Hong Kong','He planned to practice medicine, and his family, evicted from Calamba, followed him soon after.']
 
 ];
 
